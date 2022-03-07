@@ -11,6 +11,10 @@ arg1 - Path to file <br>
 arg2 - Element to write <br>
 returns: written text -> string <br>
 
+`ReadFromFile(arg1)`: <br>
+arg1 - Path to file <br>
+returns: Text from file -> string <br>
+
 `Read(arg1?)`: <br>
 arg1 - Prompt <br>
 returns: User input -> string <br>
@@ -18,5 +22,9 @@ returns: User input -> string <br>
 `ReadAsInt(arg1?)`: <br>
 arg1 - Prompt <br>
 returns: User input -> int <br>
+
+`Exit(arg1)`: <br>
+arg1 - Exit code <br>
+returns: null <br>
 
 
