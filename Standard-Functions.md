@@ -1,0 +1,22 @@
+Standard Functions in IterkoczeScript.
+
+> ? - Optional argument.
+
+`Write(arg1)`: <br>
+arg1 - Element to write <br>
+returns: null <br>
+
+`WriteToFile(arg1, arg2)`: <br>
+arg1 - Path to file <br>
+arg2 - Element to write <br>
+returns: written text -> string <br>
+
+`Read(arg1?)`: <br>
+arg1 - Prompt <br>
+returns: User input -> string <br>
+
+`ReadAsInt(arg1?)`: <br>
+arg1 - Prompt <br>
+returns: User input -> int <br>
+
+
