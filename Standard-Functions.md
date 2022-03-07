@@ -1,4 +1,4 @@
-Standard Functions in IterkoczeScript.
+Standard Functions in IterkoczeScript are functions that are defined and known at runtime. You don't need to provide any additional files or libraries in order for this functions to work.
 
 > ? - Optional argument.
 
