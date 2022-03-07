@@ -27,4 +27,9 @@ returns: User input -> int <br>
 arg1 - Exit code <br>
 returns: null <br>
 
+`ConvertToInt(arg1)`: <br> 
+(Can raise an error) <br>
+arg1 - string <br>
+returns: Converted value -> int <br>
+
 
