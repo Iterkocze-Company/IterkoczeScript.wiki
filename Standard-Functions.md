@@ -4,7 +4,7 @@ Standard Functions in IterkoczeScript are functions that are defined and known a
 
 `Write(arg1, arg2?)`: <br>
 arg1 - Element to write <br>
-arg2 - Colour for text <br>
+arg2 - [Colour](https://github.com/Iterkocze-Company/IterkoczeScript/wiki/Predefined-Variables#colours) for text <br>
 returns: null <br>
 
 `WriteToFile(arg1, arg2)`: <br>
