@@ -2,8 +2,9 @@ Standard Functions in IterkoczeScript.
 
 > ? - Optional argument.
 
-`Write(arg1)`: <br>
+`Write(arg1, arg2?)`: <br>
 arg1 - Element to write <br>
+arg2 - Colour for text <br>
 returns: null <br>
 
 `WriteToFile(arg1, arg2)`: <br>
