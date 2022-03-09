@@ -20,6 +20,11 @@ returns: Text from file -> string <br>
 arg1 - Prompt <br>
 returns: User input -> string <br>
 
+`GetChar(arg1, arg2)`: <br>
+arg1 - String <br>
+arg2 - Index of character <br>
+returns: Character at index from string -> string <br>
+
 `ReadAsInt(arg1?)`: <br>
 arg1 - Prompt <br>
 returns: User input -> int <br>
