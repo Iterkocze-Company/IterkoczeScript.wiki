@@ -6,3 +6,8 @@
 `TryConvertInt(arg1)`: <br>
 arg1 - string <br>
 returns: Converted value -> int <br>
+
+# Utility <br>
+`GetStrLen(arg1)`: <br>
+arg1 - string <br>
+returns: The lenght of the string in arg1 <br>
