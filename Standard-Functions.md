@@ -2,10 +2,22 @@ Standard Functions in IterkoczeScript are functions that are defined and known a
 
 > ? - Optional argument.
 
+### Basic
+
 `Write(arg1, arg2?)`: <br>
 arg1 - Element to write <br>
 arg2 - [Colour](https://github.com/Iterkocze-Company/IterkoczeScript/wiki/Predefined-Variables#colours) for text <br>
 returns: null <br>
+
+`Read(arg1?)`: <br>
+arg1 - Prompt <br>
+returns: User input -> string <br>
+
+`ReadAsInt(arg1?)`: <br>
+arg1 - Prompt <br>
+returns: User input -> int <br>
+
+### File I/O
 
 `WriteToFile(arg1, arg2)`: <br>
 arg1 - Path to file <br>
@@ -16,26 +28,22 @@ returns: written text -> string <br>
 arg1 - Path to file <br>
 returns: Text from file -> string <br>
 
-`Read(arg1?)`: <br>
-arg1 - Prompt <br>
-returns: User input -> string <br>
+### Strings
 
 `GetChar(arg1, arg2)`: <br>
 arg1 - String <br>
 arg2 - Index of character <br>
 returns: Character at index from string -> string <br>
 
-`ReadAsInt(arg1?)`: <br>
-arg1 - Prompt <br>
-returns: User input -> int <br>
-
-`Exit(arg1)`: <br>
-arg1 - Exit code <br>
-returns: null <br>
+### Convertion
 
 `ConvertToInt(arg1)`: <br> 
 (Can raise an error) <br>
 arg1 - string <br>
 returns: Converted value -> int <br>
 
+### Other
 
+`Exit(arg1)`: <br>
+arg1 - Exit code <br>
+returns: null <br>
