@@ -5,6 +5,7 @@ Standard Functions in IterkoczeScript are functions that are defined and known a
 ### Basic
 
 `Write(arg1, arg2?)`: <br>
+NOTE: The `Write` function ignores `null` <br>
 arg1 - Element to write <br>
 arg2 - [Colour](https://github.com/Iterkocze-Company/IterkoczeScript/wiki/Predefined-Variables#colours) for text <br>
 returns: null <br>
