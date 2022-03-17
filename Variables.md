@@ -1,4 +1,4 @@
-### Important thing to note: IS is dynamically typed.
+Important thing to note: IS is dynamically typed.
 
 ***
 
