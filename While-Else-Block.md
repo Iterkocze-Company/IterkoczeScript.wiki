@@ -1,4 +1,4 @@
-In IS, you can use a standard, C like while block, but instead of do while like in C, IterkoczeScript uses a while else block.
+In IS, you can use a standard, C like while block, but it works as a do while block. Instead of while like in C, IterkoczeScript uses a while else block.
 
 for example:
 ```
