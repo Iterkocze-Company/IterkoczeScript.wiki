@@ -6,4 +6,6 @@ To create a List, use the `new List` keyword followed by unique identifier. Like
 
 To push a value to a List, reference your List with the unique identifier followed by `.Add({value})`. Like this `L1.Add(12);`
 
+To remove a value from a List, reference your List with the unique identifier followed by `.Remove({value})`. Like this `L1.Remove(12);`
+
 To get a value from your List, reference your List with the unique identifier followed by a index. Like this `L1[0];`
