@@ -48,3 +48,10 @@ returns: Converted value -> int <br>
 `Exit(arg1)`: <br>
 arg1 - Exit code <br>
 returns: null <br>
+
+`Argument(arg1)`: <br>
+arg1 - Argument index <br>
+returns: argument -> string <br>
+
+`ArgumentCount()`: <br>
+returns: argument count -> int <br>
