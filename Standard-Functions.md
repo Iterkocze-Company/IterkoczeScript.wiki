@@ -43,6 +43,10 @@ returns: Character at index from string -> string <br>
 arg1 - string <br>
 returns: Converted value -> int <br>
 
+`ConvertToString(arg1)`: <br> 
+arg1 - element <br>
+returns: Converted value -> string <br>
+
 ### Other
 
 `Exit(arg1)`: <br>
