@@ -59,3 +59,8 @@ returns: argument -> string <br>
 
 `ArgumentCount()`: <br>
 returns: argument count -> int <br>
+
+`Execute(arg1, arg2?)`: <br>
+arg1 - Name of the command to execute <br>
+arg2 - arguments <br>
+returns: null <br>
