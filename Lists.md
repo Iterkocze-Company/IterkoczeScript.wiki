@@ -18,7 +18,7 @@ To remove a value from a List, reference your List with the unique identifier fo
 
 ### IndexOf
 
-To get a index of the value from a List, reference your List with the unique identifier followed by `.IndexOf({value})`. Like this `L1.IndexOf(12);`
+To get a index of the value from a List, reference your List with the unique identifier followed by `.IndexOf({value})`. Like this `L1.IndexOf(12);`. Returns the index of the element, if the element wasn't found returns -1.
 
 
 ***
