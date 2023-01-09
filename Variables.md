@@ -13,4 +13,6 @@ By default all variables are defined as local. In order to define a global varia
 global Points = 100;
 ```
 
-Now, the variable Points is global and can be accessed in every function
+Now, the variable Points is global and can be accessed in every function.
+
+If you wish to define a constant, use the `const` keyword
