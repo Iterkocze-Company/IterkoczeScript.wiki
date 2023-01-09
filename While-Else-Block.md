@@ -4,7 +4,7 @@ for example:
 ```
 val = 10;
 
-while val < 10 {
+while (val < 10) {
      val = val + 1;
 }
 else {
