@@ -47,7 +47,7 @@ returns: Converted value -> int <br>
 arg1 - element <br>
 returns: Converted value -> string <br>
 
-### Other
+### Utility
 
 `OK(function)`: <br>
 function - asserts if the function returned an error <br>
