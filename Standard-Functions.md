@@ -49,6 +49,10 @@ returns: Converted value -> string <br>
 
 ### Other
 
+`OK(function)`: <br>
+function - asserts if the function returned an error <br>
+returns: boolean <br> 
+
 `Exit(arg1)`: <br>
 arg1 - Exit code <br>
 returns: null <br>
