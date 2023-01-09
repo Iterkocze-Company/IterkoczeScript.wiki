@@ -80,6 +80,10 @@ arg1 - Name of the command to execute <br>
 arg2 - arguments <br>
 returns: null <br>
 
+`Linux()`: <br>
+True if running on Linux, false if not
+returns: bool <br>
+
 ### Network
 `IsServerUp(IP, timeout?)` <br>
 returns int <br>
