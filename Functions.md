@@ -7,3 +7,5 @@ In your function body, you can refer to its arguments by using the dollar sign `
 In the function definition you can't specify the arguments. You can pass different arguments to the same function and refer to them by using the dollar sign `$` 
 
 To return a value, use the `return` keyword
+
+Remember that values are passed by copy
