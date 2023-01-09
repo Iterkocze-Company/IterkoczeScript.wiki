@@ -71,5 +71,5 @@ returns: null <br>
 
 ### Network
 `IsServerUp(IP, timeout?)` <br>
-returns null <br>
+returns int <br>
 Can raise an error
