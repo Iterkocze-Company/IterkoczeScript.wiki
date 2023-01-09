@@ -64,6 +64,17 @@ returns: argument -> string <br>
 `ArgumentCount()`: <br>
 returns: argument count -> int <br>
 
+`StartRuntimeTimer()`: <br>
+Spins up the timer that can be used to measure the time that the script took to execute.
+returns null <br>
+
+`StopRuntimeTimer()`: <br>
+returns null <br>
+
+`GetRuntime()`: <br>
+Returns the runtime up to this point. Does not stop the timer. <br>
+returns int <br>
+
 `Execute(arg1, arg2?)`: <br>
 arg1 - Name of the command to execute <br>
 arg2 - arguments <br>
