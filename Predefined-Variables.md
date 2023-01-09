@@ -5,5 +5,5 @@
 
 ### Predefined Variables
 `PI`: The value of PI <br>
-`ERROR` The return value of functions that can raise an error <br>
+`ERROR` Holds the last error returned by some of the standard functions <br>
 
