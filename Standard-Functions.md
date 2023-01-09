@@ -68,3 +68,8 @@ returns: argument count -> int <br>
 arg1 - Name of the command to execute <br>
 arg2 - arguments <br>
 returns: null <br>
+
+### Network
+`IsServerUp(IP, timeout?)` <br>
+returns null <br>
+Can raise an error
