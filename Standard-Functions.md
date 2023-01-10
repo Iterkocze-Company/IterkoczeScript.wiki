@@ -36,7 +36,7 @@ arg1 - String <br>
 arg2 - Index of character <br>
 returns: Character at index from string -> string <br>
 
-### Convertion
+### Conversion
 
 `ConvertToInt(arg1)`: <br> 
 (Can raise an error) <br>
