@@ -29,6 +29,10 @@ returns: written text -> string <br>
 arg1 - Path to file <br>
 returns: Text from file -> string <br>
 
+`FileExists(arg1)`: <br>
+arg1 - Path to file <br>
+returns: bool <br>
+
 ### Strings
 
 `GetChar(arg1, arg2)`: <br>
