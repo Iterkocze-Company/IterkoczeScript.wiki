@@ -81,6 +81,9 @@ returns: argument count -> int <br>
 Spins up the timer that can be used to measure the time that the script took to execute.
 returns null <br>
 
+`ClearRuntimeTimer()`: <br>
+returns null <br>
+
 `StopRuntimeTimer()`: <br>
 returns null <br>
 
