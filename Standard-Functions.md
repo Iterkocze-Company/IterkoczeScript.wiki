@@ -40,6 +40,14 @@ arg1 - String <br>
 arg2 - Index of character <br>
 returns: Character at index from string -> string <br>
 
+`ToLower(string)`: <br>
+string - String <br>
+returns: string but all lowercase -> string <br>
+
+`ToUpper(string)`: <br>
+string - String <br>
+returns: string but all uppercase -> string <br>
+
 ### Conversion
 
 `ConvertToInt(arg1)`: <br> 
