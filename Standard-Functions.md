@@ -100,3 +100,8 @@ returns: bool <br>
 ### Network
 `*IsServerUp(IP, timeout?)` <br>
 returns int <br>
+
+### Security
+`SHA1(string)` <br>
+returns SHA1 string <br>
+
