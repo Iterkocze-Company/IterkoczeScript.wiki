@@ -1,6 +1,7 @@
 Standard Functions in IterkoczeScript are functions that are defined and known at runtime. You don't need to provide any additional files or libraries in order for this functions to work.
 
-> ? - Optional argument.
+> ? - Optional argument. <br>
+\* - Can raise an error.
 
 ### Basic
 
@@ -14,7 +15,7 @@ returns: null <br>
 arg1 - Prompt <br>
 returns: User input -> string <br>
 
-`ReadAsInt(arg1?)`: <br>
+`*ReadAsInt(arg1?)`: <br>
 arg1 - Prompt <br>
 returns: User input -> int <br>
 
@@ -97,6 +98,5 @@ True if running on Linux, false if not
 returns: bool <br>
 
 ### Network
-`IsServerUp(IP, timeout?)` <br>
+`*IsServerUp(IP, timeout?)` <br>
 returns int <br>
-Can raise an error
