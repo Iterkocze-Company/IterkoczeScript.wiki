@@ -99,9 +99,12 @@ returns: bool <br>
 
 ### Network
 `*IsServerUp(IP, timeout?)` <br>
-returns int <br>
+returns: null <br>
 
 ### Security
 `SHA1(string)` <br>
-returns SHA1 string <br>
+returns: SHA1 string <br>
+
+`IterkoczeUUID()` <br>
+returns: An UUID string. Very secure. I promise <br>
 
