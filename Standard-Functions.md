@@ -51,9 +51,9 @@ returns: string but all uppercase -> string <br>
 
 ### Conversion
 
-`ConvertToInt(arg1)`: <br> 
+`*ConvertToInt(string)`: <br> 
 (Can raise an error) <br>
-arg1 - string <br>
+string - string <br>
 returns: Converted value -> int <br>
 
 `ConvertToString(arg1)`: <br> 
