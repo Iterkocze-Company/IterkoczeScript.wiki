@@ -111,3 +111,10 @@ returns: SHA1 string <br>
 `IterkoczeUUID()` <br>
 returns: An UUID string. Very secure. I promise <br>
 
+### Json
+`Json(filePath)` <br>
+returns: A Json data variable <br>
+
+`JsonRead(jsonDataVar, keyToRead)` <br>
+returns: Read value <br>
+
