@@ -10,6 +10,8 @@ Next, read your desired value by it's key
 Write("Value of key1: " + JsonRead(json1, "key"));
 ```
 
+### Writing Json
+
 To write a simple Json file, use `JsonWrite()` passing the file name and a Dictionary with values
 ```
 new Dictionary D1;
