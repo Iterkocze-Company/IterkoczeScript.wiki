@@ -21,12 +21,12 @@ returns: User input -> int <br>
 
 ### File I/O
 
-`WriteToFile(arg1, arg2)`: <br>
+`WriteFile(arg1, arg2)`: <br>
 arg1 - Path to file <br>
 arg2 - Element to write <br>
 returns: written text -> string <br>
 
-`ReadFromFile(arg1)`: <br>
+`*ReadFile(arg1)`: <br>
 arg1 - Path to file <br>
 returns: Text from file -> string <br>
 
