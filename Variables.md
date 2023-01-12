@@ -1,18 +1,18 @@
-Important thing to note: IS is dynamically typed.
-
-***
-
-In order to define a variable in IS, just use a unique identifier that is not used yet. For example: `myVar;`
+In order to define a variable in IterkoczeScript, use a unique identifier that is not used yet. For example: `myVar;`
 
 Or you can define and initialize the variable with a value like this: `myVar = 12;`
 
 You can use your variables in the code by referencing their name. Like this `Write(myVar);`
 
-By default all variables are defined as local. In order to define a global variable, use the `global` keyword during the variable declaration.
-```
-global Points = 100;
-```
+### Variable Modifiers
 
-Now, the variable Points is global and can be accessed in every function.
+You can use modifiers with your variables.
 
-If you wish to define a constant, use the `const` keyword
+List of modifiers:
+- const: Makes the variable read only
+- global: Makes the variable available globally, not only in the current function. By default all variables are defined as local
+
+To use any modifiers, you have to start the variable definition with `remember`.
+
+`remember global const Points = 100;`
+
