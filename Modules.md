@@ -1,0 +1,5 @@
+Presenting totally not ripped from Python `--http-server` in IterkoczeScript.
+
+In order to serve files from your computer to the network, run IterkoczeScript with `IterkoczeScript --http-server [pathToDirectory]`
+
+Where `pathToDirectory` is the directory that will be served
