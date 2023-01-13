@@ -24,6 +24,9 @@ To create a List, use the `new List` keyword followed by unique identifier. Like
 ### Sort
 `List.Sort();`
 
+### Clear
+`List.Clear();`
+
 ***
 
 
