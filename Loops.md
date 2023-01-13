@@ -1,5 +1,5 @@
 # For loop
-Example for loop in ITerkoczeScript.
+Example for loop in IterkoczeScript.
 
 ```
 for (i = 0; i <= 10; 2) {
