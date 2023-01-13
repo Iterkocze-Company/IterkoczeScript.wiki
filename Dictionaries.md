@@ -10,6 +10,7 @@ Assign values `D1["MyKey"] = 10`
 #### Accessing a value
 Access their values by providing keys `D1["MyKey"]`
 
-
+### ContainsKey
+`Dictionary.ContainsKey(key) -> bool;`
 
 [example](https://github.com/Iterkocze-Company/IterkoczeScript/blob/main/Examples/dictionary.is)
