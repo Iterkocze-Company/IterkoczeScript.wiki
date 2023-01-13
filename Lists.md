@@ -9,17 +9,20 @@ To create a List, use the `new List` keyword followed by unique identifier. Like
 
 
 ### Add
-
-To push a value to a List, reference your List with the unique identifier followed by `.Add({value})`. Like this `L1.Add(12);`
+`List.Add(element);`
 
 ### Remove
+`List.Remove(element);`
 
-To remove a value from a List, reference your List with the unique identifier followed by `.Remove({value})`. Like this `L1.Remove(12);`
 
 ### IndexOf
+`List.IndexOf(element) -> int;`
 
-To get a index of the value from a List, reference your List with the unique identifier followed by `.IndexOf({value})`. Like this `L1.IndexOf(12);`. Returns the index of the element, if the element wasn't found returns -1.
+### Contains
+`List.Contains(element) -> bool;`
 
+### Sort
+`List.Sort();`
 
 ***
 
