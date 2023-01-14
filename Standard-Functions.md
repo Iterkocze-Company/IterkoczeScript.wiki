@@ -40,6 +40,12 @@ returns: null <br>
 `AllFilesIn(path)`: <br>
 returns: array of all files in a path <br>
 
+`FileGetExtention(string)`: <br>
+returns: string -> string <br>
+
+`FileGetName(file)`: <br>
+returns: string -> string <br>
+
 ### Strings
 
 `GetChar(arg1, arg2)`: <br>
@@ -63,9 +69,6 @@ returns: bool <br>
 
 `StringRemoveFirst(string)`: <br>
 Removes first character from string
-returns: string -> string <br>
-
-`StringGetExtention(string)`: <br>
 returns: string -> string <br>
 
 ### Conversion
