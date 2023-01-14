@@ -34,6 +34,9 @@ returns: Text from file -> string <br>
 arg1 - Path to file <br>
 returns: bool <br>
 
+`DirectoryCreate(path)`: <br>
+returns: null <br>
+
 ### Strings
 
 `GetChar(arg1, arg2)`: <br>
