@@ -104,6 +104,9 @@ returns: bool <br>
 `*IsServerUp(IP, timeout?)` <br>
 returns: null <br>
 
+`*Download(URL, pathToFile)` <br>
+returns: null <br>
+
 ### Security
 `SHA1(string)` <br>
 returns: SHA1 string <br>
