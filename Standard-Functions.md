@@ -19,6 +19,9 @@ returns: User input -> string <br>
 arg1 - Prompt <br>
 returns: User input -> int <br>
 
+`Negative(number)`: <br>
+returns: int <br>
+
 ### File I/O
 
 `FileWrite(arg1, arg2)`: <br>
