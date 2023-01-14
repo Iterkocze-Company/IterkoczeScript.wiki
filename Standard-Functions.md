@@ -65,6 +65,9 @@ returns: bool <br>
 Removes first character from string
 returns: string -> string <br>
 
+`StringGetExtention(string)`: <br>
+returns: string -> string <br>
+
 ### Conversion
 
 `*ConvertToInt(string)`: <br> 
