@@ -52,8 +52,11 @@ returns: string but all lowercase -> string <br>
 string - String <br>
 returns: string but all uppercase -> string <br>
 
-`StringRemove(char)`: <br>
+`StringRemove(string, char)`: <br>
 returns: processed string -> string <br>
+
+`StringEndsWith(string, string)`: <br>
+returns: bool <br>
 
 ### Conversion
 
