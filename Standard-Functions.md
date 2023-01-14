@@ -37,6 +37,9 @@ returns: bool <br>
 `DirectoryCreate(path)`: <br>
 returns: null <br>
 
+`AllFilesIn(path)`: <br>
+returns: array of all files in a path <br>
+
 ### Strings
 
 `GetChar(arg1, arg2)`: <br>
