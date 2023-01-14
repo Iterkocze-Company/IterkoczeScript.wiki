@@ -49,6 +49,9 @@ returns: string -> string <br>
 `FileGetName(file)`: <br>
 returns: string -> string <br>
 
+`GetConfigDirectory()`: <br>
+returns: string <br>
+
 ### Strings
 
 `GetChar(arg1, arg2)`: <br>
