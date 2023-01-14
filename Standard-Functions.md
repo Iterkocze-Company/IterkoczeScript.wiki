@@ -61,6 +61,10 @@ returns: processed string -> string <br>
 `StringEndsWith(string, string)`: <br>
 returns: bool <br>
 
+`StringRemoveFirst(string)`: <br>
+Removes first character from string
+returns: string -> string <br>
+
 ### Conversion
 
 `*ConvertToInt(string)`: <br> 
