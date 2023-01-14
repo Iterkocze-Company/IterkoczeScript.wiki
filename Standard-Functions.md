@@ -52,6 +52,9 @@ returns: string but all lowercase -> string <br>
 string - String <br>
 returns: string but all uppercase -> string <br>
 
+`StringRemove(char)`: <br>
+returns: processed string -> string <br>
+
 ### Conversion
 
 `*ConvertToInt(string)`: <br> 
