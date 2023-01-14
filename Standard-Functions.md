@@ -21,12 +21,12 @@ returns: User input -> int <br>
 
 ### File I/O
 
-`WriteFile(arg1, arg2)`: <br>
+`FileWrite(arg1, arg2)`: <br>
 arg1 - Path to file <br>
 arg2 - Element to write <br>
 returns: written text -> string <br>
 
-`*ReadFile(arg1)`: <br>
+`*FileRead(arg1)`: <br>
 arg1 - Path to file <br>
 returns: Text from file -> string <br>
 
@@ -120,4 +120,7 @@ returns: A Json data variable <br>
 
 `JsonRead(jsonDataVar, keyToRead)` <br>
 returns: Read value <br>
+
+`JsonArrayToArray(jsonData)` <br>
+returns: An array <br>
 
