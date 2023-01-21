@@ -16,3 +16,7 @@ To use any modifiers, you have to start the variable definition with `remember`.
 
 `remember global const Points = 100;`
 
+You can also delete the variable from memory by using:
+
+`forget Points;`
+
