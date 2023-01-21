@@ -152,3 +152,8 @@ returns: Read value <br>
 `JsonArrayToArray(jsonData)` <br>
 returns: An array <br>
 
+### Debug
+
+`DebugDump()`: <br>
+returns: null <br>
+
