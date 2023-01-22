@@ -79,9 +79,10 @@ returns: string -> string <br>
 
 ### Conversion
 
-`*ConvertToInt(string)`: <br> 
-(Can raise an error) <br>
-string - string <br>
+`*ConvertToInt(value)`: <br> 
+returns: Converted value -> int <br>
+
+`*ConvertToDouble(value)`: <br> 
 returns: Converted value -> int <br>
 
 `ConvertToString(arg1)`: <br> 
