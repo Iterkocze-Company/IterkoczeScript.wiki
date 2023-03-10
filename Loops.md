@@ -32,9 +32,9 @@ this loop will print `0` and stop.
 
 Example foreach loop in IterkoczeScript
 ```
-def Struct Person {
-    Name;
-    Age;
+def Struct Person -> {
+    member Name;
+    member Age;
 }
 
 new Struct Person P1;
@@ -46,7 +46,7 @@ P1:Age = 18;
 P2:Name = "James";
 P2:Age = 22;
 
-foreach (p in Person) {
+each (p in Person) {
     Write(p:Name);
     Write(p:Age);
 }
