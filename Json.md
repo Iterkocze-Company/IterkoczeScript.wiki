@@ -19,7 +19,7 @@ new Dictionary D1;
 D1["kokos"] = 122;
 D1["sosos"] = 133;
 
-JsonWrite("tet.json", "D1");
+JsonWrite("tet.json", D1);
 ```
 
 See the full [example](https://github.com/Iterkocze-Company/IterkoczeScript/blob/main/Examples/json.is)
