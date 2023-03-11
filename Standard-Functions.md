@@ -134,6 +134,9 @@ True if running on Linux, false if not
 returns: bool <br>
 
 ### Network
+`*Fetch(URL)` <br>
+returns: A JSON data variable<br>
+
 `*IsServerUp(IP, timeout?)` <br>
 returns: null <br>
 
@@ -149,7 +152,7 @@ returns: An UUID string. Very secure. I promise <br>
 
 ### Json
 `Json(filePath)` <br>
-returns: A Json data variable <br>
+returns: A JSON data variable <br>
 
 `JsonRead(jsonDataVar, keyToRead)` <br>
 returns: Read value <br>
