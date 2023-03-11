@@ -97,6 +97,10 @@ returns: boolean <br>
 
 `Exit(arg1)`: <br>
 arg1 - Exit code <br>
+returns: null <be>
+
+`Sleep(time)`: <br>
+time - Sleep time in ms <br>
 returns: null <br>
 
 `Argument(arg1)`: <br>
